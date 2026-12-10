@@ -73,7 +73,7 @@ An experimental project exploring action-conditioned generative world models and
   </a>
 </p>
 
-### 📚 Prepwise — Smart Exam Preparation Assistant
+### 📚 Luma — Smart Exam Preparation Assistant
 
 **Domain:** Full-Stack Development · Education Technology
 
